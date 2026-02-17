@@ -1,0 +1,6 @@
+Prompt yang digunakan:
+Bantu aku membuat kode program dalam bahasa Java dan Python yang mengimplementasikan struktur data Singly Linked List secara manual tanpa library. Program ini dapat menyimpan data mahasiswa yaitu NIM dan Nama dan memiliki fitur insert awal, posisi tertentu, akhir, delete awal, posisi tertentu, akhir, dan berdasarkn NIM serta menampilkan data. Program ini harus memilki variabel 'count' untuk menghitung jumlah data secara otomatis.
+
+Tools AI yang digunakan:
+Google Gemini
+
